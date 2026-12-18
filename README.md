@@ -38,9 +38,11 @@ Belgrade, Serbia · remote (CET) · open to relocation in Europe
 
 ### ~/ai
 
-<sub>AI systems · in portfolio-workspace</sub>
+<sub>AI systems · Python, Go</sub>
 
-Both live in [portfolio-workspace](https://github.com/bok1c4/portfolio-workspace): seven projects built spec-first, with every brief, spec and decision public.
+- **[scout](https://github.com/bok1c4/scout)** · Local tool that picks which GitHub pull request to turn into the next AI-training task for micro1's Helix, with the reason for every verdict on screen. `Python` `SQLite`
+
+The next two live in [portfolio-workspace](https://github.com/bok1c4/portfolio-workspace): seven projects built spec-first, with every brief, spec and decision public.
 
 - **[ask-boris](https://github.com/bok1c4/portfolio-workspace/tree/main/ask-boris)** · A retrieval agent on bok1c4.com that answers questions about my work, with a citation for every claim. `build`
 - **[evals](https://github.com/bok1c4/portfolio-workspace/tree/main/evals)** · Runs each project's eval set in CI, blocks a deploy on a failed run, and publishes the results. `build`
