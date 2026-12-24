@@ -2,11 +2,11 @@
 
 I work with teams to understand how they work today and where they lose time. At the studio, we connect the systems they already use and build custom software when a task calls for it.
 
-**[Website](https://bok1c4.com)** · **[Blog](https://bok1c4.com/blog)** · **[CV](https://bok1c4.com/resume)** · **[Projects](https://bok1c4.com/projects)** · **[LinkedIn](https://www.linkedin.com/in/boris-nikolic-a44a2126a/)** · [Srpski](https://bok1c4.com/sr)
+**[Website](https://bok1c4.com)** · **[Kibnet](https://kibnet.rs)** · **[Blog](https://bok1c4.com/blog)** · **[CV](https://bok1c4.com/resume)** · **[Projects](https://bok1c4.com/projects)** · **[LinkedIn](https://www.linkedin.com/in/boris-nikolic-a44a2126a/)** · [Srpski](https://bok1c4.com/sr)
 
 ### Now
 
-- **Kibnet** · Founder and consultant: business applications, integrations and AI solutions.
+- **[Kibnet](https://kibnet.rs)** · Founder and consultant: business applications, integrations and AI solutions.
 - **Fairphone** · B2B contract: Odoo modules for material traceability and carbon accounting.
 - **micro1** · AI trainer: software engineering tasks for training and evaluating AI coding models.
 
