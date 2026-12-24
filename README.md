@@ -10,13 +10,13 @@ I work with teams to understand how they work today and where they lose time. At
 - **Fairphone** · B2B contract: Odoo modules for material traceability and carbon accounting.
 - **micro1** · AI trainer: software engineering tasks for training and evaluating AI coding models.
 
-### Selected work
+### From the blog
 
-- **[Tokos admin panel](https://bok1c4.com/projects/tokos-admin-panel)** · Shop back office where confirmed orders appear without a refresh.
-- **[doc-intake](https://github.com/bok1c4/portfolio-workspace/tree/main/doc-intake)** · Turns an invoice PDF into a draft someone checks before it enters Odoo. In build.
-- **[scout](https://github.com/bok1c4/scout)** · Reviews candidate pull requests for AI training tasks and shows the reason for every verdict.
-- **[MindLockr](https://github.com/bok1c4/MindLockr)** · Desktop vault that keeps OpenPGP-encrypted secrets on your own disk.
+- [How does a service reach production safely?](https://bok1c4.com/blog/od-koda-do-produkcije)
+- [How do we detect and stop an attack?](https://bok1c4.com/blog/kako-prepoznati-napad)
+- [How far can free AI go?](https://bok1c4.com/blog/besplatan-ai-pretplata-ili-api)
+- [How do you budget for software and AI?](https://bok1c4.com/blog/budzet-za-softver)
 
-Everything else is on the [projects page](https://bok1c4.com/projects).
+More on the [blog](https://bok1c4.com/blog).
 
 <sub>Belgrade, Serbia · remote (CET)</sub>
