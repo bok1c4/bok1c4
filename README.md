@@ -12,6 +12,7 @@ I work with teams to understand how they work today and where they lose time. At
 
 ### From the blog
 
+- [How did we put the studio's knowledge into notes an AI can also read?](https://bok1c4.com/blog/baza-znanja-u-beleskama)
 - [How does a service reach production safely?](https://bok1c4.com/blog/od-koda-do-produkcije)
 - [How do we detect and stop an attack?](https://bok1c4.com/blog/kako-prepoznati-napad)
 - [How far can free AI go?](https://bok1c4.com/blog/besplatan-ai-pretplata-ili-api)
