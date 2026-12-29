@@ -7,8 +7,8 @@ I work with teams to understand how they work today and where they lose time. At
 ### Now
 
 - **[Kibnet](https://kibnet.rs)** · Founder and consultant: business applications, integrations and AI solutions.
-- **Fairphone** · B2B contract: Odoo modules for material traceability and carbon accounting.
-- **micro1** · AI trainer: software engineering tasks for training and evaluating AI coding models.
+- **[Fairphone](https://www.fairphone.com/)** · B2B contract: Odoo modules for material traceability and carbon accounting.
+- **[micro1](https://www.micro1.ai/)** · AI trainer: software engineering tasks for training and evaluating AI coding models.
 
 ### From the blog
 
